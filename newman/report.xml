@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Practice- 01/05/2022" tests="6" time="12.185">
+  <testsuite name="POST- Add Place" id="f49abb8e-b470-4982-bdce-6faca03fb482" timestamp="2026-08-06T20:07:10.713Z" tests="3" failures="0" errors="0" time="0.090">
+    <testcase name="Status code is 200" time="0.090" classname="PostAddPlace"/>
+    <testcase name="Response has place_id" time="0.090" classname="PostAddPlace"/>
+    <testcase name="Response time is under 2000ms" time="0.090" classname="PostAddPlace"/>
+  </testsuite>
+  <testsuite name="GET- Fetch Added Place" id="60017599-df32-4f86-88b9-ae49520cf5a0" timestamp="2026-08-06T20:07:10.713Z" tests="2" failures="0" errors="0" time="2.172">
+    <testcase name="Status code is 200" time="2.172" classname="GetFetchAddedPlace"/>
+    <testcase name="Response time is under 3000ms" time="2.172" classname="GetFetchAddedPlace"/>
+  </testsuite>
+  <testsuite name="POST- Update place" id="0038fa19-595a-48e9-83bb-843765d992bd" timestamp="2026-08-06T20:07:10.713Z" tests="2" failures="0" errors="0" time="2.917">
+    <testcase name="Status code is 200" time="2.917" classname="PostUpdatePlace"/>
+    <testcase name="Response message" time="2.917" classname="PostUpdatePlace"/>
+  </testsuite>
+  <testsuite name="GET- Fetch Updated Place" id="15a431f0-2f3f-4777-95db-ca098c361442" timestamp="2026-08-06T20:07:10.713Z" tests="0" failures="0" errors="0" time="1.920"/>
+  <testsuite name="POST- Delete Place" id="d2cb1897-e4c1-41c2-a2ba-f6623cb8b18a" timestamp="2026-08-06T20:07:10.713Z" tests="0" failures="0" errors="0" time="3.123"/>
+  <testsuite name="GET- Fetch Deleted Place" id="acfcf043-0874-4d77-8cf7-c25fe5439d65" timestamp="2026-08-06T20:07:10.713Z" tests="0" failures="0" errors="0" time="1.963"/>
+</testsuites>

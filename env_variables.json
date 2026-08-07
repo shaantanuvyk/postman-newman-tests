@@ -1,0 +1,40 @@
+{
+	"id": "1938a10e-6113-44e6-b14b-1cd80eab7927",
+	"name": "Location Collections",
+	"values": [
+		{
+			"key": "place_id",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "put_description",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "id",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "post_description",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "KEY",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-08-06T17:16:13.518Z",
+	"_postman_exported_using": "Postman/11.77.0"
+}

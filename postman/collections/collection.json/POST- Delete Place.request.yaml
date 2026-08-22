@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{domain}}/maps/api/place/delete/json?key=qaclick123"
+method: POST
+headers:
+  Content-Type: application/json
+queryParams:
+  key: qaclick123
+body:
+  type: json
+  content: "{\r
+
+    \    \"place_id\":\"{{place_id}}\"\r
+
+    }"
+settings: {}
+order: 5000

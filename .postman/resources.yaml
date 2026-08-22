@@ -1,0 +1,10 @@
+workspace:
+  id: fa9b94e8-a05d-4fbb-a470-a8c2d5ada291
+localResources:
+  collections:
+    - ../collection.json
+cloudResources:
+  collections:
+    ../postman/collections/collection.json: 15430857-9ce6cbb9-6adf-42ab-89e7-d074a78026f5
+  environments:
+    ../postman/environments/Location Collections.environment.yaml: 15430857-1938a10e-6113-44e6-b14b-1cd80eab7927

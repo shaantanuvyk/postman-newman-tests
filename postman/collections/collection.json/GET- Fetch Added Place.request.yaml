@@ -1,0 +1,33 @@
+$kind: http-request
+url: "{{domain}}/maps/api/place/get/json?key=qaclick123&place_id={{place_id}}"
+method: GET
+headers:
+  Content-Type: application/json
+queryParams:
+  key: qaclick123
+  place_id: "{{place_id}}"
+body:
+  type: json
+  content: ""
+scripts:
+  - type: afterResponse
+    code: "\r
+
+      \r
+
+      pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response time is under 3000ms\", function () {\r
+
+      \    pm.expect(pm.response.responseTime).to.be.below(3000);\r
+
+      });"
+    language: text/javascript
+settings: {}
+order: 2000

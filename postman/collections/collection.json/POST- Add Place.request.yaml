@@ -1,0 +1,82 @@
+$kind: http-request
+url: "{{domain}}/maps/api/place/add/json?key=qaclick123"
+method: POST
+headers:
+  - key: key
+    value: qaclick123
+    disabled: true
+  - key: Content-Type
+    value: application/json
+queryParams:
+  key: qaclick123
+body:
+  type: json
+  content: "{\r
+
+    \    \"location\": {\r
+
+    \        \"lat\": -21.06199,\r
+
+    \        \"lng\": -23.061958\r
+
+    \    },\r
+
+    \    \"accuracy\": 88,\r
+
+    \    \"name\": \"Shobha\",\r
+
+    \    \"phone_number\": \"8390565368\",\r
+
+    \    \"address\": \"301,Mahalaxmi Nagar, Ambernath {{n}}\",\r
+
+    \    \"types\": [\r
+
+    \        \"Driving\",\r
+
+    \        \"Photography\",\r
+
+    \        \"Cricket\",\r
+
+    \        \"Travelling\"\r
+
+    \    ],\r
+
+    \    \"website\": \"www.guruvayurelectricals.com\",\r
+
+    \    \"language\": \"Maharashtra\"\r
+
+    }"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: "const jsonResponses = pm.response.json();\r
+
+      pm.environment.set(\"place_id\", jsonResponses.place_id);\r
+
+      \r
+
+      pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response has place_id\", function () {\r
+
+      \    pm.expect(jsonResponses.place_id).to.exist;\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response time is under 2000ms\", function () {\r
+
+      \    pm.expect(pm.response.responseTime).to.be.below(2000);\r
+
+      });"
+    language: text/javascript
+settings: {}
+order: 1000

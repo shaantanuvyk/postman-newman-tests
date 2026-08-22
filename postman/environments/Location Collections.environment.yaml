@@ -1,0 +1,21 @@
+name: Location Collections
+color: null
+values:
+  - key: place_id
+    value: ""
+    enabled: true
+  - key: put_description
+    value: ""
+    enabled: true
+  - key: id
+    value: ""
+    enabled: true
+  - key: post_description
+    value: ""
+    enabled: true
+  - key: KEY
+    value: ""
+    enabled: true
+  - key: n
+    value: ""
+    enabled: true

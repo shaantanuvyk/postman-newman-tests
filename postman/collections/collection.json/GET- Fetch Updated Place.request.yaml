@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{domain}}/maps/api/place/get/json?key=qaclick123&place_id={{place_id}}"
+method: GET
+headers:
+  Content-Type: application/json
+queryParams:
+  key: qaclick123
+  place_id: "{{place_id}}"
+body:
+  type: json
+  content: ""
+settings: {}
+order: 4000

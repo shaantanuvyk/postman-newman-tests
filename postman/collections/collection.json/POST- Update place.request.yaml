@@ -1,0 +1,48 @@
+$kind: http-request
+url: "{{domain}}/maps/api/place/update/json?key=qaclick123"
+method: PUT
+headers:
+  Content-Type: application/json
+queryParams:
+  key: qaclick123
+body:
+  type: json
+  content: "{\r
+
+    \    \"place_id\": \"{{place_id}}\",\r
+
+    \    \"address\": \"Tilakwadiee, Belgaum {{n}}\",\r
+
+    \    \"key\": \"qaclick123\"\r
+
+    }"
+scripts:
+  - type: afterResponse
+    code: "pm.test(\"Status code is 200\", function () {\r
+
+      \    pm.response.to.have.status(200);\r
+
+      });\r
+
+      \r
+
+      pm.test(\"Response message\", function () {\r
+
+      \    const responseData = pm.response.json();\r
+
+      \    pm.expect(responseData).to.have.property('msg');\r
+
+      \    pm.expect(responseData.msg).to.be.equals(\"Address successfully updated\");\r
+
+      });\r
+
+      \r
+
+      // Increment the n variable after the request is sent\r
+
+      let currentN = parseInt(pm.environment.get(\"n\")) || 0; // Get the current value of n, default to 0 if not set\r
+
+      pm.environment.set(\"n\", currentN + 1); // Increment and set the new value\r\n"
+    language: text/javascript
+settings: {}
+order: 3000
